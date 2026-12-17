@@ -19,3 +19,7 @@ On ConsultantIndexDemo(ConsultantId)
 --Q03
 Create NonClustered Index IX_Patients_WardId
 On Patients(WardId)
+
+--Q04
+Create NonClustered Index IX_Consultants_Salary
+On Consultants(Salary)
