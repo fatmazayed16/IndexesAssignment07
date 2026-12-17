@@ -79,5 +79,8 @@ on Consultants
 Create NonClustered Index IX_Patient_Searches
 On Patients(WardId, DOB)
 
-
+--Q14
+Create NonClustered Index IX_DrugAdministrations_PatientId_DATE
+On DrugAdministrations(PatientId, DATE)
+Include (DrugCode, Dosage, Quantity)
 
