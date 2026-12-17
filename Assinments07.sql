@@ -40,7 +40,7 @@ ON Consultants(Name)
 --Q08
 Create Table PatientDrugAssignmentDemo
 (
-    PatientId int,
+    PatientId int ,
     DrugCode int,
     StartDate Date
 )
@@ -48,5 +48,11 @@ Create Table PatientDrugAssignmentDemo
 Create Unique Index UQ_PatientId_DrugCode
 on PatientDrugAssignmentDemo(PatientId, DrugCode)
 
+--Q09
+Insert Into PatientDrugAssignmentDemo(PatientId, DrugCode, StartDate)
+Values (1, 1009 , '12-17-2026')
+
+Insert Into PatientDrugAssignmentDemo(PatientId, DrugCode, StartDate)
+Values (1, 1009 , '12-01-2026')
 
 
