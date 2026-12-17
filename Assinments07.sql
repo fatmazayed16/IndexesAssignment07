@@ -59,4 +59,18 @@ Values (1, 1009 , '12-01-2026')
 --Q10
 Exec sp_helpindex 'Patients'
 
+--Q11
+--select *
+--From sys.tables
+
+--select *
+--From sys.indexes
+
+Select t.name 'table name', i.name 'index name', i.type_desc 'index type'
+From sys.tables t
+Join sys.indexes i 
+on t.object_id = i.object_id
+
+
+
 
