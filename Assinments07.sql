@@ -36,3 +36,17 @@ Include (Name, DOB)
 --Q07
 Create Unique Index UQ_Consultants_Name
 ON Consultants(Name)
+
+--Q08
+Create Table PatientDrugAssignmentDemo
+(
+    PatientId int,
+    DrugCode int,
+    StartDate Date
+)
+
+Create Unique Index UQ_PatientId_DrugCode
+on PatientDrugAssignmentDemo(PatientId, DrugCode)
+
+
+
