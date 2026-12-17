@@ -15,3 +15,7 @@ From Consultants
 
 Create Clustered Index IX_Consultant_Id
 On ConsultantIndexDemo(ConsultantId)
+
+--Q03
+Create NonClustered Index IX_Patients_WardId
+On Patients(WardId)
