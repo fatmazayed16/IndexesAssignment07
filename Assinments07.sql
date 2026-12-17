@@ -54,5 +54,9 @@ Values (1, 1009 , '12-17-2026')
 
 Insert Into PatientDrugAssignmentDemo(PatientId, DrugCode, StartDate)
 Values (1, 1009 , '12-01-2026')
+--Cannot insert duplicate key
+
+--Q10
+Exec sp_helpindex 'Patients'
 
 
