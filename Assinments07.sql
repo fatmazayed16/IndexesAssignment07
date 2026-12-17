@@ -75,7 +75,9 @@ on t.object_id = i.object_id
 Drop Index IX_Consultants_Salary
 on Consultants
 
-
+--Q13
+Create NonClustered Index IX_Patient_Searches
+On Patients(WardId, DOB)
 
 
 
