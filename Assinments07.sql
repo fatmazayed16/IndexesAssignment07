@@ -71,6 +71,11 @@ From sys.tables t
 Join sys.indexes i 
 on t.object_id = i.object_id
 
+--Q12
+Drop Index IX_Consultants_Salary
+on Consultants
+
+
 
 
 
