@@ -8,3 +8,10 @@ From Patients
 Create Clustered Index IX_Patient_Id
 On PatientIndexDemo(Id)
 
+--Q2
+Select Id 'ConsultantId' , Name 'ConsultantName', Salary
+Into ConsultantIndexDemo
+From Consultants
+
+Create Clustered Index IX_Consultant_Id
+On ConsultantIndexDemo(ConsultantId)
