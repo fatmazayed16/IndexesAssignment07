@@ -32,3 +32,7 @@ On DrugAdministrations(PatientId, DrugCode)
 Create NonClustered Index IX_Patients_WardId_Include_Name_DOB
 On Patients(WardId)
 Include (Name, DOB)
+
+--Q07
+Create Unique Index UQ_Consultants_Name
+ON Consultants(Name)
